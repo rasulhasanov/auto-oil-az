@@ -1,0 +1,4 @@
+brand,product_name,sae_viscosity,approvals,bottle_size_l,price_azn,seller_name,in_stock,is_verified,is_promoted
+DemoOil Alpha,Pro Synt 5W-30 (Nümunə),5w30,demo-api-sp; demo-oem-a1 / demo-acea-c3,4,78.00,Bakı Demo Distribyutor 1,true,true,true
+DemoOil Alpha,Pro Synt 5W-30 (Nümunə),5W 30,"demo-api-sp,demo-oem-a1,demo-acea-c3",1.0,22.5,Bakı Demo Distribyutor 1,yes,1,true
+DemoOil Beta,Hybrid Zero 0W-20 (Nümunə),0w-20,demo-ilsac-gf6;demo-acea-c5,5,99,Xəzər Demo Yağ Evi,true,false,false
